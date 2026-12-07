@@ -36,6 +36,12 @@ level_spillover <- function(S_list, z, X) {
   })
 }
 zero_spill <- function(n, m) replicate(m, matrix(0, n, n), simplify = FALSE)
+# Optional planning restrictions, read from options() so every caller (plans, evaluation,
+# PoSI interval, Monte Carlo) uses the same LP:
+#   g6.lock : logical n-vector; TRUE rows keep their reallocatable inputs fixed
+#   g6.peer : logical n x n matrix; peer[r, j] = FALSE forbids unit j in r's DEA reference set
+opt_lock <- function(n) { l <- getOption("g6.lock"); if (is.null(l)) rep(FALSE, n) else as.logical(l) }
+opt_peer <- function(n) getOption("g6.peer")
 
 centralized_alloc <- function(X, y, b, My, Mb, realloc, delta = 0.2,
                               individual_rationality = TRUE, fix_x = NULL,
@@ -61,6 +67,7 @@ centralized_alloc <- function(X, y, b, My, Mb, realloc, delta = 0.2,
     dir[row] <<- d; rhs[row] <<- r
   }
   xcols_all <- function(k) vapply(1:n, ix, numeric(1), k = k)
+  lock <- opt_lock(n); peer <- opt_peer(n)
   for (r in 1:n) {
     for (k in 1:m) add(c(il(r), ix(r, k)), c(Xs[, k], -1), "<=", 0)
     # (A)
@@ -78,12 +85,13 @@ centralized_alloc <- function(X, y, b, My, Mb, realloc, delta = 0.2,
     }
     add(cB, vB, "=", rB)
     add(il(r), rep(1, n), "=", 1)
+    if (!is.null(peer)) for (j in which(!peer[r, ])) add(il(r)[j], 1, "=", 0)
     if (individual_rationality) add(iy(r), 1, ">=", ys[r])
     for (k in 1:m) add(c(ix(r, k), idp(r, k), idm(r, k)), c(1, -1, 1), "=", Xs[r, k])
     for (k in 1:m) {
       if (!is.null(fix_x)) {
         add(ix(r, k), 1, "=", fix_x[r, k] / sx[k])
-      } else if (realloc[k]) {
+      } else if (realloc[k] && !lock[r]) {
         add(ix(r, k), 1, "<=", (1 + delta) * Xs[r, k])
         add(ix(r, k), 1, ">=", (1 - delta) * Xs[r, k])
       } else add(ix(r, k), 1, "=", Xs[r, k])
@@ -161,6 +169,7 @@ blind_face_lp <- function(X, y, b, realloc, delta, ir, v_blind, My = NULL, Mb = 
     ri[[row]] <<- rep(row, length(cols)); ci[[row]] <<- cols; vv[[row]] <<- vals
     dir[row] <<- d; rhs[row] <<- r
   }
+  lock <- opt_lock(n); peer <- opt_peer(n)
   for (a in seq_len(nb)) for (r in 1:n) {
     for (k in 1:m) add(c(il(a, r), ix(r, k)), c(Xs[, k], -1), "<=", 0)
     cA <- c(iy(a, r), il(a, r)); vA <- c(1, -ys); rA <- 0
@@ -172,10 +181,11 @@ blind_face_lp <- function(X, y, b, realloc, delta, ir, v_blind, My = NULL, Mb = 
     }
     add(cA, vA, "<=", rA); add(cB, vB, "=", rB)
     add(il(a, r), rep(1, n), "=", 1)
+    if (!is.null(peer)) for (j in which(!peer[r, ])) add(il(a, r)[j], 1, "=", 0)
     if (ir) add(iy(a, r), 1, ">=", ys[r])
   }
   for (r in 1:n) for (k in 1:m) {
-    if (realloc[k]) {
+    if (realloc[k] && !lock[r]) {
       add(ix(r, k), 1, "<=", (1 + delta) * Xs[r, k]); add(ix(r, k), 1, ">=", (1 - delta) * Xs[r, k])
     } else add(ix(r, k), 1, "=", Xs[r, k])
   }

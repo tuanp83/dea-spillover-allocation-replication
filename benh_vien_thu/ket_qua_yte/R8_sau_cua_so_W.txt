@@ -1,0 +1,39 @@
+nhan luc trong DEA: TRUE | R8_sau_cua_so_W | Y=Y_pre W=W_flow SDM x=BD DEA x=GCT phan bo lai=GCT delta=0.10 khoa cung=Hoi suc (2 khoa) tham chieu trong nhom=FALSE | 2023-03-01..2025-08-01 n=38 T=30
+r_y 1 r_b 3 
+ y: 0.018 0.564 0.154 0.086 0.02 -0.148 0.078 
+ b: 0.126 0.28 0.647 -0.064 -0.279 -0.118 0.06 
+delta 0.10: khong lan toa 0.0891 co lan toa 0.0964 PoSI 0.0070 [0.0000, >=0.0101]
+delta 0.05: khong lan toa 0.0877 co lan toa 0.0914 PoSI 0.0035 [0.0000, >=0.0051]
+delta 0.20: khong lan toa 0.0915 co lan toa 0.1057 PoSI 0.0136 [0.0000, >=0.0200]
+
+Quy doi (nam ke hoach = 12 thang cuoi, delta 0.10): tong y 84385 (79856 dot khoi/do), tong b 318.9 ty dong
+ Ke hoach khong lan toa: beta 0.0891 ~ +7112 dot khoi/do/nam va -28.4 ty dong tu tra/nam
+ PoSI 0.0070 ~ 560 dot khoi/do/nam va 2.24 ty dong tu tra/nam
+
+Phan bo theo nhom khoa ( GCT quy ve giuong = tong/365):
+                 nhom  khoa giuong_nam doi_khong_lt_pct doi_co_lt_pct
+               <char> <int>      <num>            <num>         <num>
+1:     Chuyen khoa le     4         93             0.00          3.21
+2:            Hoi suc     2         32             0.00          0.00
+3:              Ngoai    11        543            -1.10         -2.50
+4:                Noi    16        544             0.37         -1.45
+5: Ung buou-huyet hoc     5        185             2.16         10.00
+   giuong_doi_khong_lt giuong_doi_co_lt   psi_tb
+                 <num>            <num>    <num>
+1:                   0              3.0 0.000206
+2:                   0              0.0 0.000457
+3:                  -6            -13.6 0.000352
+4:                   2             -7.9 0.000218
+5:                   4             18.5 0.004380
+Ke hoach co lan toa: 13 khoa tang >1%, 9 khoa giam >1%; tuong quan hang (thay doi giuong co-khong lan toa, psi): 0.617
+
+IR (khong khoa nao giam dau ra): khong lan toa 0.0692, co lan toa 0.0811; ke hoach IR khong lan toa danh gia duoi he so uoc luong: KHONG kha thi; PoSI-IR NA; ke hoach khong IR khong lan toa con giu duoc moi khoa: KHONG
+
+Hoan vi W (199, loi 0): rho_y 0.018 p 0.834 | rho_b 0.126 p 0.126 | PoSI 0.0070, hoan vi tb 0.0026 p95 0.0068, p 0.050
+Kiem tra cheo (15/15 thang): rho_y 0.237 / -0.058; rho_b 0.228 / 0.130; PoSI A tren B 0.0085, B tren A 0.0093
+
+DDF 12 thang cuoi: trung binh 0.074; ty le tren bien 0.684; theo nhom:
+    Chuyen khoa le            Hoi suc              Ngoai                Noi 
+            1.0000             1.0000             0.5455             0.6875 
+Ung buou-huyet hoc 
+            0.6000 
