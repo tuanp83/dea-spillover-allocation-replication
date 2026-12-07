@@ -1,0 +1,4 @@
+     noIR_tiebreak noIR_solver_vertex noIR_blind_vertex_only mixed_tiebreak
+mean        0.0213             0.0113                 0.0113          2e-02
+mcse        0.0006             0.0005                 0.0005          6e-04
+reps 200 

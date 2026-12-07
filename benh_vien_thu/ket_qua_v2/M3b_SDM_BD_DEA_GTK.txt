@@ -1,0 +1,60 @@
+SDMX=BD DEAX=GTK TU=2022-03-01 SWAP= | n=39 T=42
+SD trong cua ln: 0.1994 0.3705 0.1995 0.3082 0.2297 
+
+================ W_bn ================
+ r_y 1 r_b 4 
+ HTT, Y:
+  term      est       lo       hi
+1  rho -0.06288 -0.14655 0.001615
+2   BD  0.52844  0.48646 0.571647
+3   TV  0.14909  0.12361 0.174787
+4   CD  0.10745  0.07028 0.147127
+5 W_BD  0.10373  0.02411 0.178923
+6 W_TV -0.02834 -0.06922 0.022601
+7 W_CD -0.03842 -0.09001 0.020425
+ HTT, B:
+  term        est       lo      hi
+1  rho  0.0741046 -0.04693 0.14984
+2   BD  0.2501930  0.18801 0.32512
+3   TV  0.6829454  0.64111 0.72529
+4   CD -0.0208299 -0.07844 0.04286
+5 W_BD -0.0004373 -0.12914 0.12987
+6 W_TV -0.0513870 -0.14656 0.06047
+7 W_CD -0.0477564 -0.15568 0.05634
+ delta 0.05: blind 0.1768 spatial 0.1767 PoSI 0.0007 [0.0006, >=0.0013]
+ delta 0.10: blind 0.1870 spatial 0.1871 PoSI 0.0027 [0.0016, >=0.0029]
+ delta 0.20: blind 0.2039 spatial 0.2049 PoSI 0.0051 [0.0033, >=0.0056]
+ Ke hoach spatial (delta 0,1): 18 khoa tang GTK >1%, 13 khoa giam; trung vi |doi| 10.0%
+ Placebo loi (bo qua): 0 
+ Placebo W (199): rho_y -0.063 p 0.241 | rho_b 0.074 p 0.296 | PoSI 0.0027, placebo tb 0.0017 p95 0.0056, p 0.211
+ Cross-fit (21/21 thang): rho_y 0.021 / 0.042; rho_b 0.177 / 0.283; PoSI A tren B 0.0007, B tren A 0.0007
+
+================ W_icd ================
+ r_y 1 r_b 4 
+ HTT, Y:
+  term       est        lo      hi
+1  rho  0.086877  0.025137 0.16099
+2   BD  0.511065  0.474553 0.55585
+3   TV  0.151736  0.125587 0.17720
+4   CD  0.111279  0.072493 0.15186
+5 W_BD -0.008175 -0.109867 0.08923
+6 W_TV  0.036334 -0.005259 0.09451
+7 W_CD -0.039069 -0.126013 0.04743
+ HTT, B:
+  term       est       lo      hi
+1  rho  0.143522  0.03230 0.22590
+2   BD  0.246852  0.18211 0.31710
+3   TV  0.678230  0.63315 0.72048
+4   CD -0.018812 -0.08128 0.04489
+5 W_BD -0.023590 -0.15560 0.13059
+6 W_TV -0.087719 -0.18806 0.02299
+7 W_CD  0.008337 -0.10885 0.13354
+ delta 0.05: blind 0.1768 spatial 0.1784 PoSI 0.0001 [0.0001, >=0.0002]
+ delta 0.10: blind 0.1870 spatial 0.1904 PoSI 0.0005 [0.0003, >=0.0009]
+ delta 0.20: blind 0.2039 spatial 0.2110 PoSI 0.0010 [0.0004, >=0.0015]
+ Ke hoach spatial (delta 0,1): 17 khoa tang GTK >1%, 14 khoa giam; trung vi |doi| 10.0%
+ Placebo loi (bo qua): 0 
+ Placebo W (199): rho_y 0.087 p 0.095 | rho_b 0.144 p 0.030 | PoSI 0.0005, placebo tb 0.0012 p95 0.0033, p 0.608
+ Cross-fit (21/21 thang): rho_y 0.100 / 0.157; rho_b 0.079 / 0.228; PoSI A tren B 0.0001, B tren A 0.0001
+
+DDF 12 thang cuoi (dau vao GTK,TV,CD ): trung binh 0.118 ; ty le tren bien 0.513 

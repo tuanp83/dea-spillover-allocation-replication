@@ -1,0 +1,9 @@
+data/
+*.rds
+*.xls
+*.xlsx
+rlib/
+so_lieu_giuong_goc/
+ghep_khoa_don_vi.csv
+giuong_20_12_theo_don_vi.csv
+.DS_Store

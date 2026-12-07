@@ -1,0 +1,14 @@
+[1] Adjusted quasi scores of Li, Miao & Yang (2026), static case, at the IFE estimate
+ rho score: e'M_F Wy/s2 = 1.07973, trace term (T-1-r)[tr(WB^-1) - 1/(1-rho)] = 1.08002, difference -2.84e-04
+ beta score: max |Z'M_F e/s2| = 5.66e-13;  sigma2 score: e'e/(n-1)(T-1-r) - s2 = 0.00e+00
+ factor step: |cor(F, top eigenvector of residuals)| = 1.00000000
+
+[2] Oracle F vs estimated F, r = 1, n = 40 unless noted, 400 reps
+ n=40 rho=0.0 loading=lat reps 400: estimated F -0.108, oracle F -0.018, FE 0.457 (mcse 0.006)
+ n=40 rho=0.3 loading=lat reps 400: estimated F 0.226, oracle F 0.282, FE 0.449 (mcse 0.006)
+ n=40 rho=0.0 loading=iid reps 400: estimated F -0.029, oracle F -0.023, FE -0.034 (mcse 0.005)
+ n=40 rho=0.3 loading=iid reps 400: estimated F 0.285, oracle F 0.279, FE -0.042 (mcse 0.004)
+ n=63 rho=0.0 loading=lat reps 400: estimated F -0.067, oracle F -0.014, FE 0.473 (mcse 0.004)
+ n=63 rho=0.3 loading=lat reps 400: estimated F 0.254, oracle F 0.287, FE 0.468 (mcse 0.004)
+ n=150 rho=0.0 loading=lat reps 100: estimated F -0.026, oracle F -0.006, FE 0.483 (mcse 0.006)
+ n=150 rho=0.3 loading=lat reps 100: estimated F 0.275, oracle F 0.291, FE 0.482 (mcse 0.005)

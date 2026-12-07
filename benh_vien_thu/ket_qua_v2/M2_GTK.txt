@@ -1,0 +1,60 @@
+SDMX=GTK DEAX=GTK TU=2022-03-01 SWAP= | n=39 T=42
+SD trong cua ln: 0.1994 0.3705 0.0747 0.3082 0.2297 
+
+================ W_bn ================
+ r_y 1 r_b 4 
+ HTT, Y:
+   term      est       lo       hi
+1   rho -0.07714 -0.14770 0.006952
+2   GTK  0.20120  0.11105 0.308235
+3    TV  0.20388  0.17880 0.233827
+4    CD  0.38215  0.34296 0.413470
+5 W_GTK  0.10082  0.02161 0.183487
+6  W_TV -0.01605 -0.06676 0.039345
+7  W_CD  0.04150 -0.02866 0.111203
+ HTT, B:
+   term      est       lo      hi
+1   rho  0.09062 -0.04049 0.17272
+2   GTK -0.02452 -0.23530 0.20000
+3    TV  0.72441  0.68784 0.76339
+4    CD  0.08644  0.03241 0.13445
+5 W_GTK -0.09697 -0.28202 0.08102
+6  W_TV -0.05156 -0.15866 0.06251
+7  W_CD -0.06054 -0.15621 0.05538
+ delta 0.05: blind 0.1768 spatial 0.1770 PoSI 0.0008 [0.0008, >=0.0016]
+ delta 0.10: blind 0.1870 spatial 0.1875 PoSI 0.0029 [0.0014, >=0.0032]
+ delta 0.20: blind 0.2039 spatial 0.2058 PoSI 0.0052 [0.0028, >=0.0059]
+ Ke hoach spatial (delta 0,1): 16 khoa tang GTK >1%, 13 khoa giam; trung vi |doi| 10.0%
+ Placebo loi (bo qua): 0 
+ Placebo W (199): rho_y -0.077 p 0.166 | rho_b 0.091 p 0.181 | PoSI 0.0029, placebo tb 0.0115 p95 0.0496, p 0.688
+ Cross-fit: KHONG uoc luong duoc ( system is computationally singular: reciprocal condition number = 3.30639e-29 )
+
+================ W_icd ================
+ r_y 2 r_b 4 
+ HTT, Y:
+   term      est       lo      hi
+1   rho  0.10246  0.02882 0.17241
+2   GTK  0.14514  0.04985 0.23452
+3    TV  0.19404  0.16461 0.22421
+4    CD  0.33526  0.29660 0.37206
+5 W_GTK  0.24012  0.03254 0.39223
+6  W_TV  0.06174  0.01252 0.12113
+7  W_CD -0.01709 -0.09433 0.07637
+ HTT, B:
+   term      est       lo      hi
+1   rho  0.14352  0.03555 0.21633
+2   GTK -0.01002 -0.22013 0.20084
+3    TV  0.71644  0.67286 0.75748
+4    CD  0.08490  0.03258 0.13392
+5 W_GTK -0.05562 -0.30614 0.27266
+6  W_TV -0.05687 -0.16671 0.05311
+7  W_CD -0.01721 -0.12361 0.08792
+ delta 0.05: blind 0.1768 spatial 0.1808 PoSI 0.0006 [0.0002, >=0.0007]
+ delta 0.10: blind 0.1870 spatial 0.1955 PoSI 0.0026 [0.0007, >=0.0053]
+ delta 0.20: blind 0.2039 spatial 0.2219 PoSI 0.0058 [0.0024, >=0.0092]
+ Ke hoach spatial (delta 0,1): 18 khoa tang GTK >1%, 14 khoa giam; trung vi |doi| 10.0%
+ Placebo loi (bo qua): 0 
+ Placebo W (199): rho_y 0.102 p 0.101 | rho_b 0.144 p 0.015 | PoSI 0.0026, placebo tb 0.0063 p95 0.0205, p 0.548
+ Cross-fit: KHONG uoc luong duoc ( system is computationally singular: reciprocal condition number = 2.39162e-29 )
+
+DDF 12 thang cuoi (dau vao GTK,TV,CD ): trung binh 0.118 ; ty le tren bien 0.513 

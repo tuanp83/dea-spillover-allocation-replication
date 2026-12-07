@@ -1,0 +1,36 @@
+[T1] Reduced LP vs full LP, IR off
+ delta=0.05
+               M1        M2        M3        M4
+full    0.3077625 0.3040058 0.4034305 0.4023896
+reduced 0.3077625 0.3040058 0.4034305 0.4023896
+diff    0.0000000 0.0000000 0.0000000 0.0000000
+ delta=0.20
+               M1        M2        M3          M4
+full    0.3548954 0.3475313 0.4494873  0.44374647
+reduced 0.3548954 0.3475313 0.4494873  0.44385756
+diff    0.0000000 0.0000000 0.0000000 -0.00011109
+ multipliers m^y: mean 1.3925 range 1.0463 2.5565  m^b: mean 1.3803 
+
+[T2] Slope theorem: dv/ddelta at 0+ vs x-weighted dispersion around weighted median
+ eps=1e-03: numeric dv/ddelta 0.40178 | formula 0.40166 | p(K,E) = 0.00723, 0 | muY*Y+muB*B = 1.00000
+          numeric dPoSI/ddelta 0.03994 | lower bound 0.03492
+          share of E with av<0: 0.35  sum(Delta E)/sum E at eps: -0.1979 
+ eps=1e-04: numeric dv/ddelta 0.40209 | formula 0.40209 | p(K,E) = 0.00723, 0 | muY*Y+muB*B = 1.00000
+          numeric dPoSI/ddelta 0.03926 | lower bound 0.03424
+          share of E with av<0: 0.35  sum(Delta E)/sum E at eps: -0.1979 
+
+[T3] Monte Carlo: Theorem bounds |V(x;c-hat)-V(x;c)| <= E, regret <= 2E, |PoSI error| <= 2E
+ reps 200 failed 0 
+          E errV_s errV_b regret posi_in posi_true posi_err posi_lb
+mean 0.0239 0.0049 0.0029 0.0008  0.0130    0.0118   0.0032 -0.0349
+max  0.0862 0.0249 0.0137 0.0110  0.0625    0.0489   0.0171  0.0306
+min  0.0038 0.0001 0.0000 0.0000  0.0015   -0.0036   0.0000 -0.1565
+ Violations: errV_s>E 0, errV_b>E 0, regret>2E 0, posi_err>2E 0 (tol 1e-7)
+ Tightness: mean regret/2E 0.014, mean posi_err/2E 0.067; PoSI lower bound positive in 4.0% of reps
+
+[T1b] Why M4 differs at delta = 0.2: lower bounds on the planned levels in the reduced optimum
+ min Y_r/y_r 1.0446, min B_r/b_r -0.0195, provinces with B_r < 0: 1, Y_r < 0: 0
+
+[T4] Directional differentiability of v at the point estimate: right plus left derivative along random D
+ delta=0.05: mean |right| 0.00193, mean right+left 0.000000, max |right+left| 0.000000, share right+left < -1e-5: 0.00 (concavity not implied; 0 means differentiable)
+ delta=0.20: mean |right| 0.00803, mean right+left -0.000000, max |right+left| 0.000000, share right+left < -1e-5: 0.00 (concavity not implied; 0 means differentiable)

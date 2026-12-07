@@ -1,0 +1,5 @@
+Monte Carlo hieu chinh BV: n = 39 khoa, T = 42 thang, W_icd, delta 0.10, 99 hoan vi, seed 5000+i.
+He so that (HTT): rho_y 0.087, theta_y -0.008 0.036 -0.039 | rho_b 0.144, theta_b -0.024 -0.088 0.008
+== null       lap 150 loi 0 | PoSI mau 0.0006 | that -0.0003 | cheo -0.0008 (NA 0) | placebo tb 0.0008 | bac bo 10%: 0.053 (se 0.018) 5%: 0.040 | r_y tb 2.99 r_b tb 4.00 | 3033 s
+== uoc_luong  lap 150 loi 0 | PoSI mau 0.0015 | that 0.0011 | cheo -0.0002 (NA 0) | placebo tb 0.0007 | bac bo 10%: 0.327 (se 0.038) 5%: 0.180 | r_y tb 2.97 r_b tb 4.00 | 2062 s
+== gap_doi    lap 150 loi 0 | PoSI mau 0.0034 | that 0.0031 | cheo 0.0022 (NA 0) | placebo tb 0.0008 | bac bo 10%: 0.893 (se 0.025) 5%: 0.767 | r_y tb 2.98 r_b tb 4.00 | 1730 s

@@ -1,0 +1,7 @@
+Monte Carlo phep thu placebo W. n = 40, T = 10, delta = 0.10, khong IR, 99 lan hoan vi moi lan lap, seed 9000+i.
+== khong_lan_toa_FE     lap 200 loi 0 | PoSI mau tb 0.0013 | bac bo 10%: 0.080 (se 0.019) | 5%: 0.035 (se 0.013) | placebo loi tb 0.0 | 264 s
+== khong_lan_toa_HTT    lap 200 loi 0 | PoSI mau tb 0.0015 | bac bo 10%: 0.115 (se 0.023) | 5%: 0.060 (se 0.017) | placebo loi tb 0.0 | 774 s
+== yeu_to_chung_FE      lap 200 loi 0 | PoSI mau tb 0.0065 | bac bo 10%: 0.925 (se 0.019) | 5%: 0.815 (se 0.027) | placebo loi tb 0.0 | 274 s
+== yeu_to_chung_HTT     lap 200 loi 0 | PoSI mau tb 0.0016 | bac bo 10%: 0.125 (se 0.023) | 5%: 0.095 (se 0.021) | placebo loi tb 0.0 | 724 s
+== lan_toa_HTT          lap 200 loi 0 | PoSI mau tb 0.0103 | bac bo 10%: 0.910 (se 0.020) | 5%: 0.885 (se 0.023) | placebo loi tb 0.0 | 822 s
+== lan_toa_yeu_to_HTT   lap 200 loi 0 | PoSI mau tb 0.0102 | bac bo 10%: 0.940 (se 0.017) | 5%: 0.920 (se 0.019) | placebo loi tb 0.0 | 744 s
